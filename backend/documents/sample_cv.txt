@@ -1,0 +1,69 @@
+DAVID — DESARROLLADOR DE SOFTWARE
+=====================================
+
+PERFIL PROFESIONAL
+------------------
+Desarrollador de software con experiencia en desarrollo web full-stack, inteligencia artificial y machine learning.
+Apasionado por construir productos que resuelven problemas reales con tecnología moderna.
+
+EXPERIENCIA LABORAL
+-------------------
+Desarrollador Full-Stack | Empresa Tech XYZ | 2022 – Presente
+- Desarrollé aplicaciones web con React, Node.js y PostgreSQL.
+- Implementé pipelines de CI/CD con GitHub Actions y Docker.
+- Lideré la migración de una arquitectura monolítica a microservicios, reduciendo el tiempo de despliegue en un 40%.
+- Integré APIs de terceros (Stripe, Twilio, SendGrid) para funcionalidades de pagos y notificaciones.
+
+Desarrollador Backend Junior | StartupABC | 2020 – 2022
+- Construí APIs RESTful con Python y FastAPI.
+- Trabajé con bases de datos PostgreSQL y Redis.
+- Implementé autenticación JWT y autorización basada en roles.
+
+HABILIDADES TÉCNICAS
+--------------------
+Lenguajes: JavaScript (ES2022+), TypeScript, Python, SQL
+Frontend: React, Next.js, TailwindCSS, Vite
+Backend: Node.js, Express, FastAPI, Django
+Bases de datos: PostgreSQL, MongoDB, Redis, SQLite
+Cloud & DevOps: Docker, GitHub Actions, AWS (S3, EC2, Lambda), Railway, Render
+IA/ML: OpenAI API, Anthropic Claude API, LangChain, ChromaDB, scikit-learn
+Herramientas: Git, VS Code, Linux/Mac CLI, Figma (básico)
+
+PROYECTOS DESTACADOS
+--------------------
+Pregúntale a mi CV (2024)
+- Chatbot RAG embebido en portfolio personal.
+- Stack: React, FastAPI, ChromaDB, OpenAI Embeddings, Claude API.
+- El usuario puede preguntar sobre mi experiencia y el sistema busca semánticamente en documentos reales.
+
+E-commerce Platform (2023)
+- Plataforma de comercio electrónico full-stack con React y Node.js.
+- Integración con Stripe para pagos, sistema de inventario en tiempo real.
+- Desplegado en Railway con PostgreSQL y Redis.
+
+Dashboard de Analytics (2022)
+- Dashboard interactivo con visualizaciones en tiempo real usando D3.js y WebSockets.
+- Backend en FastAPI con PostgreSQL y procesamiento de datos con pandas.
+
+EDUCACIÓN
+---------
+Ingeniería en Sistemas Computacionales | Universidad TechMex | 2016 – 2020
+Cursos relevantes: Algoritmos y Estructuras de Datos, Bases de Datos, Redes, Inteligencia Artificial.
+
+CERTIFICACIONES
+---------------
+- AWS Certified Developer – Associate (2023)
+- Meta Frontend Developer Professional Certificate (2022)
+- DeepLearning.AI — Machine Learning Specialization (2023)
+
+IDIOMAS
+-------
+- Español: Nativo
+- Inglés: Avanzado (C1)
+
+CONTACTO
+--------
+Email: david@example.com
+LinkedIn: linkedin.com/in/david-dev
+GitHub: github.com/david-dev
+Portfolio: david-portfolio.dev

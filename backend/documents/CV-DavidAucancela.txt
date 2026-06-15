@@ -1,0 +1,174 @@
+JONATHAN DAVID AUCANCELA — INGENIERO DE SOFTWARE
+==================================================
+
+INFORMACIÓN PERSONAL
+--------------------
+Nombre: Jonathan David Aucancela
+Título: Ingeniero de Software & Desarrollador Fullstack
+Ubicación: Quito, Ecuador
+Email: jonathan_jd@outlook.com
+GitHub: https://github.com/DavidAucancela
+LinkedIn: jonathan-david-aucancela
+Portfolio: https://davidaucancela-portfolio.vercel.app/
+Experiencia: 2+ años
+
+PERFIL PROFESIONAL
+------------------
+Ingeniero de software enfocado en construir sistemas robustos y aplicaciones escalables.
+Especializado en arquitectura desacoplada, principios SOLID, desarrollo fullstack y DevOps.
+Integra inteligencia artificial en productos reales: RAG, embeddings, streaming con Claude API y OpenAI.
+Enfoque pragmático: "no me ato a un lenguaje o herramienta, me ato al problema."
+Disponible para proyectos fullstack, backend y oportunidades remotas.
+
+HABILIDADES TÉCNICAS
+--------------------
+Backend:
+  - Node.js, Django, NestJS, FastAPI, ASP.NET Core (C#)
+
+Frontend:
+  - React, Vue.js 3, Angular, Svelte, Next.js, React Native (Expo)
+
+Bases de datos:
+  - PostgreSQL, MySQL, Redis, Microsoft SQL Server, pgvector (búsqueda vectorial)
+
+DevOps y herramientas:
+  - Docker, Docker Compose, Kubernetes, Terraform, Jenkins, GitHub Actions, Postman, Swagger
+
+Cloud y despliegue:
+  - AWS, Google Cloud, Microsoft Azure, Vercel, Railway, Render
+
+Inteligencia Artificial:
+  - Claude API (Haiku, Sonnet, Opus), OpenAI API, OpenAI Embeddings, RAG, ChromaDB, pgvector, n8n, TensorFlow, Cursor
+
+Lenguajes:
+  - JavaScript, TypeScript, Python, C#, SQL, HTML5, CSS3
+
+Seguridad:
+  - OWASP Top 10, JWT, bcrypt, Helmet.js, CSRF, CORS, ISO 27001, auditoría de seguridad
+
+EXPERIENCIA LABORAL Y PROYECTOS
+--------------------------------
+
+UBApp — Sistema de Gestión de Envíos con IA (Enero 2026 — Proyecto de Titulación)
+  Descripción: Sistema de almacenamiento y gestión de envíos con búsqueda semántica potenciada por IA.
+  Stack: Python, Django, Django REST Framework, Angular, TypeScript, Leaflet, PostgreSQL + pgvector, OpenAI text-embedding-ada-002, Docker, Nginx, Redis.
+  Características:
+    - Embeddings de 1536 dimensiones por envío almacenados en pgvector.
+    - Búsqueda híbrida: keyword (ILIKE) + semántica en paralelo con similitud coseno en SQL.
+    - Índice IVFFLAT para búsqueda vectorial en menos de 100ms.
+    - Visualización geográfica en tiempo real con Leaflet.
+    - Orquestación completa con Docker Compose + Nginx.
+  Resultado: Reducción del tiempo de búsqueda de 4 minutos a menos de 20 segundos (mejora del 92%).
+
+MindLog — App Móvil de Diario Personal con IA (Mayo 2026)
+  Descripción: Aplicación móvil fullstack con diario personal e inteligencia artificial conversacional y detección de estado de ánimo.
+  Stack: Expo SDK 54, React Native, TypeScript, Zustand, TanStack Query v5, FastAPI async, SQLAlchemy asyncpg, Alembic, PostgreSQL (Supabase), Claude Haiku (mood detection), Claude Sonnet (chat/resumen), OpenAI text-embedding-3-small, Railway.
+  Características:
+    - RAG sobre entradas del usuario mediante similitud coseno.
+    - Streaming SSE en tiempo real via XHR (workaround para React Native con Expo).
+    - Detección automática de 6 emociones con Claude Haiku.
+    - Perfil acumulativo del usuario inyectado en prompts.
+    - Infinite scroll paginado con TanStack Query (20 entradas por página).
+    - expo-secure-store para tokens JWT en keychain nativo.
+  Resultado: Primera app móvil del portafolio con IA conversacional, distribuida mediante Expo EAS Preview.
+
+AnaOS — Plataforma SaaS para Cooperativas Financieras (Noviembre 2025 — Cliente)
+  Descripción: Plataforma multi-tenant para gestión de cooperativas financieras con planes de suscripción diferenciados.
+  Stack: ASP.NET Core (C#), Entity Framework Core, React, TypeScript, Vite, PostgreSQL, JWT, Docker Compose, Railway.
+  Características:
+    - 7 modelos de dominio con aislamiento estricto por tenant.
+    - 3 planes diferenciados: Basic, Pro, Enterprise.
+    - JWT con tenantId — cada query filtra automáticamente por tenant.
+    - Dashboards por rol de usuario (admin, gestor, socio).
+    - Verificación de email con tokens de 24h TTL.
+  Resultado: Plataforma SaaS en producción con 3 planes activos.
+
+LLM Observatory — Panel de Observabilidad para Claude API (Marzo 2026)
+  Descripción: Sistema de observabilidad para monitoreo de uso de Claude API con métricas en tiempo real.
+  Stack: Node.js, Express, Socket.io, React, Chart.js, PostgreSQL, SDK wrapper sobre @anthropic-ai/sdk con patrón Proxy, WebSocket.
+  Características:
+    - Interceptor async de métricas sin latencia perceptible (0ms overhead).
+    - Tracking de tokens, costo y TTFT (time to first token).
+    - Comparación multi-modelo: Claude Haiku, Sonnet, Opus.
+    - Exportación CSV y alertas de presupuesto configurables.
+    - Actualizaciones en tiempo real via WebSocket.
+  Resultado: SDK drop-in con 0ms de overhead sobre Claude API para monitoreo completo.
+
+Ideancestral — Catálogo Digital de Artesanías Ecuatorianas (Febrero 2026 — Freelance)
+  Descripción: Plataforma de catálogo digital multiidioma para artesanos ecuatorianos con gestión propia.
+  Stack: Vue.js 3, Vue Router, Vue i18n, Composition API, Node.js, Express, JWT, PostgreSQL, Vercel, Render, WhatsApp API.
+  Características:
+    - Soporte 3 idiomas (ES/EN/PT) con detección automática del navegador.
+    - Modo oscuro/claro sin dependencias externas.
+    - Carrito de compras con checkout vía WhatsApp.
+    - Panel administrativo CRUD sin conocimiento técnico requerido.
+    - Galería de imágenes con lazy loading nativo.
+  Resultado: Plataforma en producción permitiendo que artesanos locales gestionen catálogos digitales.
+
+Notes App — Gestor Full-Stack de Notas (Abril 2026)
+  Descripción: Aplicación full-stack de notas con autenticación JWT, categorías, archivado y arquitectura por capas.
+  Stack: React 18, Vite 5, Axios, Python 3.12, Django 4.2, Django REST Framework, simplejwt, PostgreSQL 16, Docker Compose, Vercel, Railway.
+  Arquitectura: View → Service → Repository → ORM (4 capas estrictas).
+  Seguridad: JWT access token (15min) + refresh token (7 días) con blacklist en logout, todas las notas filtradas por usuario autenticado.
+  API: 13 endpoints para CRUD de notas, categorías y autenticación.
+  Resultado: Aplicación en producción en Vercel + Railway con arquitectura verificable y seguridad integral.
+
+SecuraBank — Sistema Bancario Seguro (Febrero 2025)
+  Descripción: Sistema de transacciones bancarias que implementa OWASP Top 10.
+  Stack: Node.js, Express, HTML, CSS, JavaScript, JWT, bcrypt, PostgreSQL, Helmet.js.
+  Mitigaciones OWASP implementadas: A01 (RBAC con middleware), A02 (bcrypt + HTTPS + JWT HS256), A03 (queries parametrizadas 100%), A05 (Helmet.js con CSP estricta), A07 (rate limiting + refresh tokens).
+  Características: Auditoría inmutable en cada transacción, 5 capas independientes de seguridad.
+
+MapCriminals — Mapa Interactivo de Criminales (Diciembre 2025)
+  Descripción: Mapa mundial interactivo con datos en tiempo real de criminales más buscados (FBI API + Google Trends).
+  Stack: Leaflet.js, JavaScript Vanilla, Chart.js, Node.js, Express, FBI API, Google Trends API, Railway, caché en memoria.
+  Características: Proxy backend con caché por niveles (FBI 1h, Trends 6h), filtros cruzados, soporte bilingüe ES/EN, 20+ países.
+
+Equity — Pipeline ETL (Noviembre 2025)
+  Descripción: Pipeline automatizado de limpieza y carga de datos desde JSON a PostgreSQL.
+  Stack: Python, Django, PostgreSQL, pgAdmin.
+  Características: 3 fases (Extract, Transform, Load) con rollback automático, modo dry-run, logs de auditoría inmutables.
+  Resultado: Reducción del tiempo de carga de 2 horas manuales a menos de 5 minutos, cero errores.
+
+ConQuito — Visualización de Fundaciones de Quito (Octubre 2025)
+  Descripción: Visualización interactiva de fundaciones sociales de Quito para política pública.
+  Stack: JavaScript Vanilla, Leaflet.js, Chart.js, GeoJSON, Datos Abiertos Quito.
+  Resultado: 50+ fundaciones mapeadas en 8 zonas, entregado a ConQuito para toma de decisiones.
+
+ArtEcuador — Catálogo Estático de Artesanías (Diciembre 2025)
+  Descripción: Catálogo web estático de artesanías ecuatorianas en un único HTML con cero dependencias npm.
+  Stack: HTML5, CSS3, JavaScript Vanilla, Docker, nginx:alpine, Railway, Google Fonts.
+  Resultado: Catálogo en producción en Railway sin servidor de aplicaciones.
+
+SEGURIDAD INFORMÁTICA
+----------------------
+Práctica Institucional — ESPOCH DETIC (6 meses)
+  Evaluación integral de infraestructura institucional con estándar ISO 27001.
+  Alcance: inventario de activos, análisis de vulnerabilidades, revisión de controles ISO 27001, gap analysis con recomendaciones priorizadas por riesgo.
+
+HackTheBox — Starting Point Labs (Completados)
+  - Meow: enumeración Nmap, credenciales por defecto en Telnet (Very Easy, Linux)
+  - Fawn: explotación FTP con autenticación anónima (Very Easy, Linux)
+  - Dancing: null sessions en SMB (Very Easy, Windows)
+  - Redeemer: Redis expuesto sin autenticación, dump de base de datos (Very Easy, Linux)
+
+CERTIFICACIONES
+---------------
+- Introduction to Cybersecurity — Cisco Networking Academy
+  Módulos: panorama de amenazas (malware, ingeniería social), protección (cifrado, IAM), respuesta a incidentes.
+
+- Curso Certificado de Ciberseguridad — IBM SkillsBuild (2026)
+  Módulos: gestión de riesgos, operaciones SOC, análisis de amenazas, SIEM, respuesta a incidentes, forense digital.
+
+EDUCACIÓN
+---------
+Ingeniería en Software
+Escuela Superior Politécnica de Chimborazo (ESPOCH) — Quito, Ecuador
+
+CONTACTO Y ENLACES
+------------------
+Email: jonathan_jd@outlook.com
+GitHub: https://github.com/DavidAucancela
+LinkedIn: https://linkedin.com/in/jonathan-david-aucancela
+Portfolio: https://davidaucancela-portfolio.vercel.app/
+Disponible para proyectos remotos y colaboraciones internacionales.
